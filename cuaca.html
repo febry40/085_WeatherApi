@@ -17,11 +17,16 @@
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script>
-        
+        $("#getWeather").click(function() {
+            const kota = $("#lokasiInput").val();
+            if (!kota) {
+                alert("Masukkan nama kota terlebih dahulu!");
+                return;
+            }
 
             const urlapi = "https://api.weatherapi.com/v1/current.json?key=e9ddab3ae08e4b7187811255250610&q=" + kota + "&aqi=no";
             
-            
+        });
     </script>
 </body>
 </html>
